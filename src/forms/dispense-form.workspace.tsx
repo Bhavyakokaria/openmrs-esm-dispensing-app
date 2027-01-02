@@ -205,7 +205,7 @@ const DispenseForm: React.FC<Workspace2DefinitionProps<DispenseFormProps, {}, {}
             },
             (error) => {
               showSnackbar({
-                title: 'Stock dispense error',
+                title: t('stockDispenseError', 'Stock dispense error'),
                 kind: 'error',
                 subtitle: error?.message,
               });
